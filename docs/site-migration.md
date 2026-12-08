@@ -34,4 +34,4 @@ If rollback is necessary, use `wrangler rollback <version> --config <matching-co
 
 The proposal form's browser tests simulate Turnstile and API responses; a real user completed a local live submission before release. A production-domain submission with a real human check remains a separate manual verification. Review and removal of proposal records are manual under governance policy 006.
 
-Iowa formation is submitted and awaiting approval as of the launch announcement; federal 501(c)(3) recognition has not been received. Open Collective donation setup remains pending until the correct Stripe account is connected and the public contribution flow is usable. Those states must not be inferred from an active profile alone.
+Iowa approved and processed LibreAccessibility’s articles of incorporation on 17 November 2026. The Secretary of State confirmed the approval on 3 December 2026. Federal 501(c)(3) recognition has not been received. Open Collective donation setup remains pending until the correct Stripe account is connected and the public contribution flow is usable. Those states must not be inferred from an active profile alone.
